@@ -1,0 +1,6 @@
+{
+  "name": "Silent Topup",
+  "description": "Nirob Topup - Premium gaming top-up app with Google Sign-in, live order status, and main admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
